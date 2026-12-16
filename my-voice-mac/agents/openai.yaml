@@ -1,0 +1,4 @@
+interface:
+  display_name: "我的电子嘴巴"
+  short_description: "在苹果芯片 Mac 上用本人录音做双参考试听，校准后生成中文口播"
+  default_prompt: "请用 $my-voice-mac 检查我的 Mac，指导我录制两段自己的声音，先生成短句给我试听。"
